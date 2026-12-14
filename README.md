@@ -1,4 +1,4 @@
-# MSPM0+ Environmental Controller
+# TI TM4C123GH6PM Environmental Controller
 
 
 
@@ -44,7 +44,7 @@ Day 3: requirements, architecture, traceability, and verification baseline.
 
 - `firmware/drivers/` — device drivers
 
-- `firmware/platform/` — MSPM0-specific code
+- `firmware/platform/` — TM4C123GH6PM-specific code
 
 - `tests/` — tests and test support
 
@@ -76,9 +76,9 @@ Day 3: requirements, architecture, traceability, and verification baseline.
 
 - Environmental sensor: TBD
 
-- IDE: Code Composer Studio, version TBD
+- Build system: CMake
 
-- SDK: TI MSPM0 SDK, version TBD
+- Compiler: arm-none-eabi-gcc / arm-none-eabi-g++ (host unit tests: g++)
 
 
 
